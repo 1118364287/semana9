@@ -1,0 +1,18 @@
+1. El Sistema Operativo (El Terreno)
+Es la base de todo. Imagínalo como el suelo firme o el edificio donde vamos a montar nuestra oficina. Puede ser un servidor en la nube que corre Linux (como Ubuntu) o Windows. Su trabajo es prestarle la memoria, la luz y la fuerza computacional a todo lo que pongamos encima. Sin él, nada puede arrancar.
+
+2. Node.js (El Motor)
+Es el entorno de ejecución. Por sí solo, el sistema operativo no entiende el código de las aplicaciones web modernas. Node.js es el motor que se instala sobre el sistema operativo para traducir y ejecutar ese código a la velocidad de la luz. Es el operario que hace que las cosas se muevan.
+
+3. Aplicación server.js (El Cerebro / La Lógica)
+Este es el archivo de texto real donde los programadores escriben las reglas del negocio. Es el programa que creamos. En un sistema de incidencias, dentro de server.js está la orden que dice: “Cuando llegue un reporte de un vecino con una foto de un brote de dengue, recíbelo, guárdalo en la base de datos y avísale al coordinador de salud”.
+
+4. El Puerto (La Puerta de Entrada)
+El servidor está conectado a Internet, pero necesita una puerta específica para que la aplicación server.js reciba las cartas. Eso es el puerto (por ejemplo, el puerto 3000 o 8080). Cuando configuras la aplicación, le dices: “Escucha en el puerto 3000”. Así, cuando el celular del ciudadano envía el reporte, sabe exactamente por cuál "puerta virtual" entrar al edificio para que server.js lo atienda.
+
+5. Los Logs (La Bitácora de Control)
+Es el libro de actas o el diario de campo del sistema. A medida que server.js trabaja dentro del sistema operativo, va escribiendo en un archivo de texto todo lo que pasa:
+
+"10:40 PM: Se recibió un reporte de la vereda Troncal de Hacha."
+
+"10:41 PM: ERROR: No se pudo conectar a la base de datos."
